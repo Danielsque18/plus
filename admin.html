@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Правка текстов — Школа Плюс</title>
+  <link rel="icon" href="favicon.png">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body class="admin">
+  <main>
+    <p class="kicker">Только для школы</p>
+    <h1>Правка текстов</h1>
+    <p class="hint">Меняйте название, цену и описание. На этом компьютере сайт сразу показывает правки. Кнопка «Как было» возвращает тексты из группы и карточки Яндекса.</p>
+    <form id="editor">
+      <div class="admin-bar">
+        <button class="btn" type="submit">Сохранить</button>
+        <button class="btn light" type="button" id="reset">Как было</button>
+        <a class="btn light" href="index.html">Открыть сайт</a>
+      </div>
+      <p class="saved" id="saved" role="status"></p>
+
+      <details class="block" open>
+        <summary>Первый экран</summary>
+        <div class="fields">
+          <label>Заголовок
+            <input name="heroTitle" required>
+          </label>
+          <label>Вторая строка, фиолетовая
+            <input name="heroAccent" required>
+          </label>
+          <label>Текст под заголовком
+            <textarea name="heroLead" required></textarea>
+          </label>
+          <label>Телефон, как его видит родитель
+            <input name="phone" required>
+          </label>
+          <label>Строка про цены
+            <textarea name="priceNote"></textarea>
+          </label>
+          <label>Новая обложка
+            <input name="photo" type="file" accept="image/*">
+          </label>
+          <p class="fine">Если фото не выбирать, останется текущее. Слишком большой файл браузер может не сохранить.</p>
+        </div>
+      </details>
+
+      <div id="program-fields"></div>
+
+      <details class="block">
+        <summary>Ближайшие события</summary>
+        <div id="soon-fields" class="fields"></div>
+      </details>
+    </form>
+  </main>
+  <script src="js/data.js?v=1"></script>
+  <script src="js/admin.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+@font-face{
+  font-family:Manrope;
+  src:url("manrope-cyr.woff2") format("woff2");
+  font-weight:200 800;
+  font-style:normal;
+  font-display:swap;
+  unicode-range:U+0400-04FF,U+0500-052F,U+2DE0-2DFF,U+A640-A69F,U+0301;
+}
+@font-face{
+  font-family:Manrope;
+  src:url("manrope-lat.woff2") format("woff2");
+  font-weight:200 800;
+  font-style:normal;
+  font-display:swap;
+  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+2000-206F,U+20AC,U+2122;
+}
